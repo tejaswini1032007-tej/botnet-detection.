@@ -1,0 +1,12 @@
+{
+    "Experiment": "RF Top 5 Features",
+    "Feature_Count": 5,
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1_Score": 1.0,
+    "TN": 4445,
+    "FP": 0,
+    "FN": 0,
+    "TP": 9825
+}

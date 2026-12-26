@@ -1,0 +1,33 @@
+{
+  "dataset": "CTU-13 capture20110810.binetflow",
+  "training_rows": 57078,
+  "test_rows": 14270,
+  "deduplicated_test_rows": 13500,
+  "feature_count": 69,
+  "accuracy": 0.9999299229152068,
+  "precision_botnet": 0.999898229187869,
+  "recall_botnet": 1.0,
+  "f1_botnet": 0.9999491120044781,
+  "confusion_matrix": [
+    [
+      4444,
+      1
+    ],
+    [
+      0,
+      9825
+    ]
+  ],
+  "deduplicated_accuracy": 0.9999259259259259,
+  "deduplicated_confusion_matrix": [
+    [
+      4438,
+      1
+    ],
+    [
+      0,
+      9061
+    ]
+  ],
+  "sklearn_version": "1.9.0"
+}

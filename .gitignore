@@ -1,0 +1,14 @@
+
+.venv/
+users.db
+__pycache__/
+app_old.py
+app_before_extras.py
+
+models/unsw_intrusion_model.joblib
+models/cross_dataset_model.joblib
+models/botnet_detection_top5_model.joblib
+
+dataset/
+*.csv
+*.binetflow
