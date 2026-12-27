@@ -21,7 +21,7 @@ from sklearn.tree import DecisionTreeClassifier
 # =========================================================
 
 st.set_page_config(
-    page_title="CyberGuard AI | Network Security",
+    page_title="Botnet Traffic Detection | Network Security",
     page_icon="🛡️",
     layout="wide"
 )
