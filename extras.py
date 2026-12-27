@@ -19,7 +19,7 @@ def boot():
     if st.session_state.get("booted"):
         return
     slot, text = st.empty(), ""
-    for line in ["starting CyberGuard AI", "loading models", "arming sensors", "waking the cats"]:
+    for line in ["starting Botnet Traffic Detection", "loading models", "arming sensors", "waking the cats"]:
         text += f"> {line}... done\n"
         slot.markdown(TERM + text + "</div>", unsafe_allow_html=True)
         time.sleep(0.5)

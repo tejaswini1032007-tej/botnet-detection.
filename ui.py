@@ -149,7 +149,7 @@ def _check(name, password):
 def _login_page():
     _, mid, _ = st.columns([1, 3, 1])
     with mid:
-        st.markdown('<div class="brand">🛡️ CyberGuard AI</div>' + scene(),
+        st.markdown('<div class="brand">🛡️ Botnet Traffic Detection</div>' + scene(),
                     unsafe_allow_html=True)
         login, signup = st.tabs(["Log in", "Sign up"])
         with login, st.form("login"):
@@ -189,7 +189,7 @@ def start():
 
 def banner():
     global _banner_slot
-    st.markdown('<div class="brand">🛡️ CyberGuard AI</div>', unsafe_allow_html=True)
+    st.markdown('<div class="brand">🛡️ Botnet Traffic Detection</div>', unsafe_allow_html=True)
     _banner_slot = st.empty()
     counter(0)
 

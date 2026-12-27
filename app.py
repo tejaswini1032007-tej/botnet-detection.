@@ -638,7 +638,7 @@ else:
                     textColor=colors.HexColor("#087f5b"), fontSize=19, spaceAfter=10
                 ))
                 story = [
-                    Paragraph("CYBERGUARD AI — NETWORK SECURITY REPORT", styles["ReportTitle"]),
+                    Paragraph("BOTNET TRAFFIC DETECTION — NETWORK SECURITY REPORT", styles["ReportTitle"]),
                     Paragraph(f"Generated: {datetime.now().strftime('%d-%m-%Y %H:%M:%S')}", styles["Normal"]),
                     Paragraph(f"Dataset: {dataset_name}", styles["Normal"]),
                     Paragraph(f"File: {uploaded_file.name}", styles["Normal"]),
@@ -712,7 +712,7 @@ else:
                 st.error(f"Could not generate PDF report: {exc}")
 
             # Existing TXT report and CSV results
-            txt_report = f"""CYBERGUARD AI - NETWORK SECURITY REPORT
+            txt_report = f"""BOTNET TRAFFIC DETECTION - NETWORK SECURITY REPORT
     Generated: {datetime.now().strftime('%d-%m-%Y %H:%M:%S')}
     Dataset: {dataset_name}
     File: {uploaded_file.name}
@@ -767,4 +767,4 @@ if selected_page.startswith("📄 Reports & History"):
         st.info("No detection history yet. Upload a supported dataset to begin.")
 
 st.sidebar.divider()
-st.sidebar.caption("CyberGuard AI | Research / academic prototype")
+st.sidebar.caption("Botnet Traffic Detection | Research / academic prototype")
